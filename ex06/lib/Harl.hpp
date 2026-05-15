@@ -6,7 +6,7 @@
 /*   By: mrapp-he <mrapp-he@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/14 17:59:12 by mrapp-he          #+#    #+#             */
-/*   Updated: 2026/04/15 00:21:37 by mrapp-he         ###   ########.fr       */
+/*   Updated: 2026/05/13 23:47:48 by mrapp-he         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,7 +30,6 @@ class Harl {
 		void info(void);
 		void warning(void);
 		void error(void);
-
 	public:
 		Harl();
 		~Harl();

@@ -6,7 +6,7 @@
 /*   By: mrapp-he <mrapp-he@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/13 23:09:40 by mrapp-he          #+#    #+#             */
-/*   Updated: 2026/04/14 11:05:39 by mrapp-he         ###   ########.fr       */
+/*   Updated: 2026/05/13 11:10:54 by mrapp-he         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,10 +20,10 @@ class HumanB {
 		std::string _name;
 		Weapon* _weapon;
 	public:
+		HumanB(const std::string& name);
 		~HumanB();
 		void attack(void) const;
 		void setWeapon(Weapon& weapon);
-		HumanB(const std::string& name);
 };
 
 #endif

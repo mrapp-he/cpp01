@@ -6,7 +6,7 @@
 /*   By: mrapp-he <mrapp-he@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/13 23:09:52 by mrapp-he          #+#    #+#             */
-/*   Updated: 2026/04/14 11:09:05 by mrapp-he         ###   ########.fr       */
+/*   Updated: 2026/05/15 16:27:58 by mrapp-he         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,8 +14,14 @@
 
 Weapon::Weapon(const std::string& type) : _type(type) {}
 
-const std::string& Weapon::getType(void) const {return (this->_type);}
+const std::string& Weapon::getType(void) const {
+	return (this->_type);
+}
 
-void Weapon::setType(const std::string& type) {this->_type = type;}
+void Weapon::setType(const std::string& type) {
+	this->_type = type;
+}
 
-Weapon::~Weapon() {std::cout << "Weapon has been destroyed!" << std::endl;}
+Weapon::~Weapon() {
+	std::cout << "Weapon has been destroyed!" << std::endl;
+}

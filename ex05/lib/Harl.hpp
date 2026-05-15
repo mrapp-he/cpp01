@@ -6,7 +6,7 @@
 /*   By: mrapp-he <mrapp-he@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/14 17:59:12 by mrapp-he          #+#    #+#             */
-/*   Updated: 2026/04/14 21:14:21 by mrapp-he         ###   ########.fr       */
+/*   Updated: 2026/05/13 23:45:36 by mrapp-he         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,22 +24,21 @@
 # define WARNING "I think I deserve to have some extra bacon for free. I’ve been coming for years, whereas you started working here just last month."
 # define ERROR "This is unacceptable! I want to speak to the manager now."
 
+typedef struct s_func {
+	std::string level;
+	void (Harl::*func)(void);
+}	t_func;
+
 class Harl {
 	private:
 		void debug(void);
 		void info(void);
 		void warning(void);
 		void error(void);
-
 	public:
 		Harl();
 		~Harl();
 		void complain(std::string level);
 };
-
-typedef struct s_func {
-	std::string level;
-	void (Harl::*func)(void);
-}	t_func;
 
 #endif

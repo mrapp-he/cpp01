@@ -6,7 +6,7 @@
 /*   By: mrapp-he <mrapp-he@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/10 14:03:45 by mrapp-he          #+#    #+#             */
-/*   Updated: 2026/04/14 10:29:46 by mrapp-he         ###   ########.fr       */
+/*   Updated: 2026/05/13 11:01:46 by mrapp-he         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,9 +21,9 @@ class Zombie {
 	private:
 		std::string _name;
 	public:
+		Zombie(const std::string& name);
 		~Zombie();
 		void announce(void);
-		Zombie(const std::string& name);
 };
 
 void randomChump(const std::string& name);
