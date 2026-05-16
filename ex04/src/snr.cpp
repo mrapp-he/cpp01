@@ -6,7 +6,7 @@
 /*   By: mrapp-he <mrapp-he@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/14 13:15:27 by mrapp-he          #+#    #+#             */
-/*   Updated: 2026/05/13 11:23:27 by mrapp-he         ###   ########.fr       */
+/*   Updated: 2026/05/15 18:40:00 by mrapp-he         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,7 @@ bool searchAndReplace(std::string file, std::string find, std::string replace) {
 	if (!readFile.is_open())
 		return (std::cerr << OPEN_ERR << std::endl, false);
 
-	std::ofstream writeFile((std::string){file + ".replace"}.c_str());
+	std::ofstream writeFile(std::string(file + ".replace").c_str());
 	if (!writeFile.is_open())
 		return (std::cerr << OPEN_ERR << std::endl, false);
 

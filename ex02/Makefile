@@ -6,7 +6,7 @@
 #    By: mrapp-he <mrapp-he@student.42lisboa.com>   +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/10/26 20:38:33 by mrapp-he          #+#    #+#              #
-#    Updated: 2026/04/13 19:07:27 by mrapp-he         ###   ########.fr        #
+#    Updated: 2026/05/16 02:16:01 by mrapp-he         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -14,17 +14,17 @@ NAME = brain
 SRCS = main.cpp
 OBJ_DIR = build
 OBJS = $(SRCS:%.cpp=$(OBJ_DIR)/%.o)
-CPP = c++
-CPPFLAGS = -g -Wall -Wextra -Werror -std=c++98
+CXX = c++
+CXXFLAGS = -g -Wall -Wextra -Werror -std=c++98
 
 all: $(NAME)
 
 $(NAME): $(OBJS)
-	@$(CPP) $(OBJS) -o $(NAME)
+	@$(CXX) $(OBJS) -o $(NAME)
 	@echo "Executable created!"
 
 $(OBJ_DIR)/%.o: %.cpp | $(OBJ_DIR)
-	@$(CPP) $(CPPFLAGS) -c $< -o $@
+	@$(CXX) $(CXXFLAGS) -c $< -o $@
 
 $(OBJ_DIR):
 	@mkdir -p $(OBJ_DIR)/src
